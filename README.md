@@ -11,3 +11,8 @@
 - Repository ini bertujuan menyimpan dan mendokumentasikan kode program proyek. Selain sebagai bagian dari tugas kelompok, proyek ini juga menjadi sarana belajar menerapkan dasar-dasar pemrograman Python pada kasus yang dekat dengan kehidupan kampus.
 
 - Presentasi proyek dapat dilihat di https://perpuskampus.site
+
+# study kasus
+- ahasiswa sering membutuhkan buku dari perpustakaan untuk mendukung perkuliahan. Namun, jika peminjaman masih dicatat secara manual, mencari dan mendata buku bisa memakan waktu.
+Untuk mengatasi hal itu, Kelompok 04 membuat program Perpustakaan Kampus dengan Python. Melalui program ini, pengguna dapat mencari buku, lalu meminjamnya jika tersedia. Setelah selesai dibaca, buku dikembalikan agar bisa dipinjam oleh pengguna lain.
+Dengan program ini, proses peminjaman buku diharapkan menjadi lebih mudah, cepat, dan teratur.
